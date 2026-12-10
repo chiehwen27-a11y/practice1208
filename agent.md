@@ -12,4 +12,6 @@ https://github.com/chiehwen27-a11y/practice1208
 2. 將上述的 HTTPS 或 SSH 網址設定為名為 `origin` 的遠端倉庫。
 3. 建立並切換至 `main` 分支。
 4. 暫存所有檔案、生成 Commit 並推送到遠端。
- 
+
+## 發布github page網址
+https://chiehwen27-a11y.github.io/practice1208/

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>全速奔跑｜新手跑班（精簡 RWD 版）</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+:root{--b:#0d6efd;--o:#ff5722;--bg:#f4f8ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;color:#1e293b;overflow-x:hidden}
+.nav{position:sticky;top:0;z-index:99;background:#fff;border-bottom:1px solid #e2e8f0;padding:12px 0}
+.nav-in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center}
+.brand{font-weight:800;font-size:1.15rem;color:var(--b);text-decoration:none}
+.tgl{display:inline-flex;border:1px solid #cbd5e1;background:#f8fafc;border-radius:8px;padding:6px 10px;cursor:pointer}
+.links{display:none;flex-direction:column;width:100%;list-style:none;margin:10px 0 0;padding:8px 0 0;border-top:1px solid #e2e8f0;gap:10px}
+.links.open{display:flex}.links a{text-decoration:none;color:#334155;font-weight:600}
+.cta{background:var(--o);color:#fff!important;font-weight:700;border-radius:50px;padding:10px 22px;text-decoration:none;border:0;cursor:pointer;display:inline-block;text-align:center}
+.hero{background:linear-gradient(120deg,#093c94,var(--b),#2b82ff);color:#fff;padding:56px 0}
+.hero-box{display:grid;grid-template-columns:1fr;gap:28px;align-items:center}
+.glass{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.28);border-radius:20px;padding:24px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);background:#fff;color:#1e293b;border-radius:14px;padding:12px;text-align:center;margin-top:16px}
+.stats b{color:var(--b);font-size:1.3rem;display:block}.stats small{color:#64748b}
+.sec{padding:64px 0}.soft{background:var(--bg)}.head{text-align:center;margin-bottom:36px}
+.head span{color:var(--b);font-weight:800;font-size:.8rem;letter-spacing:1px}
+.grid-4,.grid-2,.grid-3{display:grid;grid-template-columns:1fr;gap:20px}
+.card-b{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:22px;height:100%}
+.ico{width:46px;height:46px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;font-weight:700;margin-bottom:12px}
+.step{border-left:3px solid var(--b);padding-left:16px}.step .tag{background:var(--b);color:#fff;font-size:.75rem;font-weight:700;padding:3px 9px;border-radius:6px;display:inline-block;margin-bottom:8px}
+.goal{color:var(--b);font-weight:700;font-size:.88rem;margin-top:8px}
+.pill{background:var(--bg);color:var(--b);font-weight:700;border-radius:12px;padding:14px;text-align:center}
+.form-box{max-width:720px;margin:0 auto;background:#fff;border-radius:20px;padding:28px;box-shadow:0 12px 30px rgba(15,23,42,.07)}
+.f-grid{display:grid;grid-template-columns:1fr;gap:14px}
+input,select{width:100%;padding:11px 13px;border:1px solid #cbd5e1;border-radius:10px;font-size:.95rem}
+footer{background:#0f172a;color:#cbd5e1;padding:24px 0}
+@media(min-width:768px){
+  .grid-4,.grid-2{grid-template-columns:repeat(2,1fr)}.grid-3{grid-template-columns:repeat(3,1fr)}.f-grid{grid-template-columns:repeat(2,1fr)}.full{grid-column:1/-1}
+}
+@media(min-width:992px){
+  .tgl{display:none}.links{display:flex!important;flex-direction:row;align-items:center;width:auto;margin:0;padding:0;border:0;gap:24px}
+  .hero{padding:80px 0}.hero-box{grid-template-columns:1.2fr .9fr;gap:36px}.grid-4{grid-template-columns:repeat(4,1fr)}
+  .step{border-left:0;border-top:3px solid var(--b);padding-left:0;padding-top:18px}
+}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="container nav-in">
+  <a class="brand" href="#top">⚡ 全速奔跑｜新手跑班</a>
+  <button class="tgl" onclick="m.classList.toggle('open')">☰</button>
+  <ul class="links" id="m">
+    <li><a href="#top">首頁</a></li><li><a href="#pain">痛點</a></li><li><a href="#sol">解決方法</a></li><li><a href="#cur">課程特色及課程內容</a></li>
+    <li><a class="cta" href="#book">預約體驗</a></li>
+  </ul>
+</div></nav>
+
+<header id="top" class="hero"><div class="container hero-box">
+  <div>
+    <p class="mb-2">🏅 已有 1,200+ 位跑步新手順利無傷完賽</p>
+    <h1 class="fw-bold display-6 mb-3">從零開始，愛上跑步<br>專為新手打造的科學化跑班</h1>
+    <p class="opacity-75 mb-4">不看體能與速度，跟著教練從跑姿與呼吸起步，8 週輕鬆邁向 5K／10K！</p>
+    <div class="d-flex flex-wrap gap-3">
+      <a class="cta px-4 py-3" href="#book">立即預約體驗 →</a>
+      <a class="btn btn-outline-light rounded-pill px-4 py-3 fw-bold" href="#cur">8 週課表</a>
+    </div>
+  </div>
+  <div class="glass">
+    <div class="d-flex justify-content-between mb-2"><span class="badge bg-warning text-dark">熱烈招生中</span><small>台北／新北 團練</small></div>
+    <h5 class="fw-bold">8 週新手蛻變計畫</h5>
+    <ul class="list-unstyled small mb-0">
+      <li class="mb-2">✅ 每週 1 次實體團練 + 2 次線上自主課表</li>
+      <li class="mb-2">✅ 依體能分組，不怕跟不上</li>
+      <li>✅ 跑姿分析與肌力防護指導</li>
+    </ul>
+    <div class="stats">
+      <div><b>8 週</b><small>訓練週期</small></div>
+      <div><b>1 : 8</b><small>教練配比</small></div>
+      <div><b>98%</b><small>完課滿意</small></div>
+    </div>
+  </div>
+</div></header>
+
+<section id="pain" class="sec"><div class="container">
+  <div class="head"><span>PAIN POINTS</span><h2 class="fw-bold mt-1">跑步常見痛點</h2><p class="text-muted mb-0">新手練跑最常遇到的 4 大困擾</p></div>
+  <div class="grid-4">
+    <div class="card-b text-center"><div class="ico bg-danger-subtle text-danger">喘</div><h6 class="fw-bold">跑一下就喘</h6><p class="text-muted small mb-0">不會調配呼吸，跑不到 1K 就氣喘吁吁。</p></div>
+    <div class="card-b text-center"><div class="ico bg-warning-subtle text-warning">傷</div><h6 class="fw-bold">容易受傷疼痛</h6><p class="text-muted small mb-0">跑姿或跨步不當，膝蓋與腳踝容易不適。</p></div>
+    <div class="card-b text-center"><div class="ico bg-info-subtle text-info">懶</div><h6 class="fw-bold">缺乏動力難堅持</h6><p class="text-muted small mb-0">一個人練跑孤單，遇到撞牆期容易中斷。</p></div>
+    <div class="card-b text-center"><div class="ico bg-primary-subtle text-primary">迷</div><h6 class="fw-bold">盲目亂跑沒章法</h6><p class="text-muted small mb-0">沒有科學課表，不知道配速與心率怎麼搭。</p></div>
+  </div>
+</div></section>
+
+<section id="sol" class="sec soft"><div class="container">
+  <div class="head"><span>SOLUTIONS</span><h2 class="fw-bold mt-1">我們的解決方法</h2><p class="text-muted mb-0">安全、科學、有伴陪的循序訓練</p></div>
+  <div class="grid-2">
+    <div class="card-b d-flex gap-3 align-items-start"><div class="ico bg-primary text-white flex-shrink-0 mb-0">姿</div><div><h6 class="fw-bold">姿勢矯正與呼吸調節</h6><p class="text-muted small mb-0">一對一檢視跑姿與步頻，搭配節奏呼吸，告別跑不動。</p></div></div>
+    <div class="card-b d-flex gap-3 align-items-start"><div class="ico bg-primary text-white flex-shrink-0 mb-0">表</div><div><h6 class="fw-bold">循序漸進科學課表</h6><p class="text-muted small mb-0">依體能分組，從走跑交替穩健累積有氧耐力。</p></div></div>
+    <div class="card-b d-flex gap-3 align-items-start"><div class="ico bg-primary text-white flex-shrink-0 mb-0">教</div><div><h6 class="fw-bold">專業教練團隨隊指導</h6><p class="text-muted small mb-0">教練與助教全程陪跑，即時調整動作與配速。</p></div></div>
+    <div class="card-b d-flex gap-3 align-items-start"><div class="ico bg-primary text-white flex-shrink-0 mb-0">群</div><div><h6 class="fw-bold">溫馨熱情的跑友社群</h6><p class="text-muted small mb-0">學員群組互相打卡打氣，一起挑戰完賽目標。</p></div></div>
+  </div>
+</div></section>
+
+<section id="cur" class="sec"><div class="container">
+  <div class="head"><span>CURRICULUM</span><h2 class="fw-bold mt-1">課程特色及課程內容</h2><p class="text-muted mb-0">8 週四階段課表，從零基礎到完成 5 公里</p></div>
+  <div class="grid-4">
+    <div class="step"><div class="card-b"><span class="tag">第 1–2 週</span><h6 class="fw-bold">基礎建立期</h6><p class="text-muted small mb-0">跑姿基礎、呼吸節奏、熱身與核心啟動。</p><div class="goal">走跑交替 15–20 分鐘</div></div></div>
+    <div class="step"><div class="card-b"><span class="tag">第 3–4 週</span><h6 class="fw-bold">耐力培養期</h6><p class="text-muted small mb-0">有氧基礎、下肢穩定肌力與心率認識。</p><div class="goal">連續慢跑 20–30 分鐘</div></div></div>
+    <div class="step"><div class="card-b"><span class="tag">第 5–6 週</span><h6 class="fw-bold">技巧進階期</h6><p class="text-muted small mb-0">步頻優化、變速跑體驗與跑步經濟性。</p><div class="goal">穩定有氧 35–45 分鐘</div></div></div>
+    <div class="step"><div class="card-b"><span class="tag">第 7–8 週</span><h6 class="fw-bold">目標挑戰期</h6><p class="text-muted small mb-0">賽前減量、配速策略與恢復伸展。</p><div class="goal">完成 5K 畢業測驗</div></div></div>
+  </div>
+  <div class="grid-3 mt-4">
+    <div class="pill">每週 1 次實體團練</div><div class="pill">每週 2 次線上自主課表</div><div class="pill">教練跑姿錄影回饋</div>
+  </div>
+</div></section>
+
+<section id="book" class="sec soft"><div class="container">
+  <div class="head"><span>FREE TRIAL</span><h2 class="fw-bold mt-1">預約體驗</h2><p class="text-muted mb-0">免費體驗一堂新手團練課</p></div>
+  <div class="form-box">
+    <form onsubmit="event.preventDefault();alert('已收到預約，專人將盡快與您聯繫！')" class="f-grid">
+      <div><label class="form-label small">您的姓名 *</label><input required placeholder="請輸入姓名"></div>
+      <div><label class="form-label small">聯絡電話 *</label><input type="tel" required placeholder="請輸入手機號碼"></div>
+      <div class="full"><label class="form-label small">電子信箱 *</label><input type="email" required placeholder="example@email.com"></div>
+      <div><label class="form-label small">目前跑步經驗</label><select><option>完全沒跑過</option><option>偶爾跑 1–2K</option><option>可跑 3–5K</option></select></div>
+      <div><label class="form-label small">體驗場次</label><select><option>週二 19:30</option><option>週四 19:30</option><option>週六 07:30</option></select></div>
+      <div class="full mt-2"><button class="cta w-100 py-3" type="submit">立即預約免費體驗 →</button></div>
+    </form>
+  </div>
+</div></section>
+
+<footer><div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 small">
+  <strong class="text-white">⚡ 全速奔跑｜新手跑班</strong><span>© 2026 全速奔跑 Running Club</span>
+</div></footer>
+</body>
+</html>
