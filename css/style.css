@@ -108,8 +108,25 @@ body {
   color: #fff;
   background:
     linear-gradient(90deg, rgba(28, 91, 190, .96) 0%, rgba(33, 109, 203, .82) 42%, rgba(24, 92, 173, .18) 72%, rgba(20, 77, 133, .05) 100%),
-    url("../img/pasted_running_hero.png") center 42% / cover no-repeat,
     #3d78b4;
+}
+
+.hero-photo {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 52%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 72% center;
+  z-index: 0;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(90deg, rgba(28, 91, 190, .96) 0%, rgba(33, 109, 203, .82) 42%, rgba(24, 92, 173, .18) 72%, rgba(20, 77, 133, .05) 100%);
+  pointer-events: none;
 }
 
 .hero-section::after {
@@ -616,10 +633,16 @@ body {
   }
 
   .hero-section {
-    background:
-      linear-gradient(90deg, rgba(27, 88, 184, .94), rgba(33, 109, 203, .62)),
-      url("../img/pasted_running_hero.png") 68% center / cover no-repeat,
-      #3974bd;
+    background: #3974bd;
+  }
+
+  .hero-photo {
+    width: 100%;
+    object-position: 68% center;
+  }
+
+  .hero-overlay {
+    background: linear-gradient(90deg, rgba(27, 88, 184, .94), rgba(33, 109, 203, .62));
   }
 
   .hero-copy {
