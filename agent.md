@@ -15,3 +15,4 @@ https://github.com/chiehwen27-a11y/practice1208
 
 ## 發布github page網址
 https://chiehwen27-a11y.github.io/practice1208/
+https://chiehwen27-a11y.github.io/practice1208/index2.html
