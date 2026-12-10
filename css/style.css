@@ -114,10 +114,11 @@ body {
 .hero-photo {
   position: absolute;
   inset: 0 0 0 auto;
-  width: 52%;
+  width: 54%;
   height: 100%;
   object-fit: cover;
-  object-position: 72% center;
+  object-position: 55% center;
+  background: #eef4fa;
   z-index: 0;
 }
 
