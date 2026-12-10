@@ -1,17 +1,126 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-Hant">
 
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Bootstrap demo</title>
+  <title>全速奔跑 | 新手跑班</title>
   <link href="css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-  <h1>Hello, world!</h1>
-  
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+          <span class="brand-mark" aria-hidden="true">✈</span>
+          <span>全速奔跑 <b>|</b> 新手跑班</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+          aria-controls="mainNav" aria-expanded="false" aria-label="展開選單">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item"><a class="nav-link" href="#pain">關於跑班</a></li>
+            <li class="nav-item"><a class="nav-link" href="#solution">課程特色</a></li>
+            <li class="nav-item"><a class="nav-link" href="#plan">課程內容</a></li>
+            <li class="nav-item"><a class="nav-link" href="#signup">課程價錢</a></li>
+            <li class="nav-item"><a class="nav-link" href="#signup">學員見證</a></li>
+            <li class="nav-item"><a class="nav-link" href="#signup">常見問題</a></li>
+            <li class="nav-item ms-lg-2"><a class="btn nav-cta" href="#signup">立即報名體驗</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="hero-overlay"></div>
+      <div class="container hero-container">
+        <div class="row align-items-center">
+          <div class="col-lg-7 col-xl-6">
+            <div class="hero-copy">
+              <h1>從零開始，愛上跑步<br>專為跑步新手打造的<br>科學化循序漸進訓練班</h1>
+              <p>不用怕累、不怕追趕，跟著專業教練，從第一步慢慢跑。<br>每3K/10K｜進階備賽班</p>
+              <div class="hero-actions">
+                <a class="btn btn-primary hero-btn" href="#signup">預約免費體驗課</a>
+                <a class="btn btn-outline-light hero-btn" href="#plan">觀看課程分享</a>
+              </div>
+              <div class="rating-row">
+                <div class="avatar-stack" aria-hidden="true"><span>🏃</span><span>🏃‍♀️</span><span>👟</span></div>
+                <div><strong>已有1,000+學員完成新手班</strong><div class="stars">★★★★★</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pain-section" id="pain">
+      <div class="container">
+        <div class="section-heading"><h2>跑步常見痛點</h2><p>你也遇到這些跑步煩惱嗎？</p></div>
+        <div class="row g-3 justify-content-center">
+          <div class="col-12 col-sm-6"><article class="pain-card"><div class="card-icon">🏃</div><h3>跑一下就喘、速度跟不上</h3><p>不到跑熱情就放棄，跑不到1公里就難過</p></article></div>
+          <div class="col-12 col-sm-6"><article class="pain-card"><div class="card-icon">🔧</div><h3>容易受傷、膝蓋腳跟痛</h3><p>姿勢不正確或熱身不足，跑完就痛到崩潰</p></article></div>
+          <div class="col-12 col-sm-6"><article class="pain-card"><div class="card-icon">⏰</div><h3>缺乏動力、難以持之以恆</h3><p>一個人跑好孤單，也不知道下次如何開始</p></article></div>
+          <div class="col-12 col-sm-6"><article class="pain-card"><div class="card-icon">📋</div><h3>盲目亂跑、不知道怎麼練</h3><p>沒有科學化跑法，也沒有教練指導</p></article></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="solution-section" id="solution">
+      <div class="container">
+        <div class="section-heading"><h2>我們的解決方法</h2><p>科學化引導，讓跑步變得輕鬆又安全</p></div>
+        <div class="row g-3">
+          <div class="col-md-6"><article class="solution-card"><span class="solution-icon">🏃‍♀️</span><div><h3>漸進式跑走與間歇訓練</h3><p>從走跑配合開始，先建立基礎，再逐步提升距離。</p></div></article></div>
+          <div class="col-md-6"><article class="solution-card"><span class="solution-icon">🗓️</span><div><h3>循序漸進科學跑表</h3><p>依個人體能調整跑距與速度，確保穩定進步。</p></div></article></div>
+          <div class="col-md-6"><article class="solution-card"><span class="solution-icon">🧑‍🏫</span><div><h3>專業教練即刻動作糾正</h3><p>每次帶跑並提供即時姿勢與腳步建議。</p></div></article></div>
+          <div class="col-md-6"><article class="solution-card"><span class="solution-icon">👥</span><div><h3>溫馨熱情的跑友社群</h3><p>每週相約練跑，互相支持，不再孤單。</p></div></article></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="course-section" id="plan">
+      <div class="container">
+        <div class="section-heading"><h2>課程特色及課程內容</h2><p>8 週新手課表：由零開始到 5 公里完賽</p></div>
+        <div class="timeline"><div class="timeline-line"></div><div class="timeline-step active"></div><div class="timeline-step active"></div><div class="timeline-step active"></div><div class="timeline-step"></div></div>
+        <div class="row g-3 course-cards">
+          <div class="col-6 col-lg-3"><article class="course-card"><span class="course-tag">基礎篇 1-2</span><h3>基礎建立期</h3><p>暖身、呼吸、跑姿與基本間歇練習。</p></article></div>
+          <div class="col-6 col-lg-3"><article class="course-card"><span class="course-tag">基礎篇 3-4</span><h3>耐力強化期</h3><p>穩定跑法與走跑搭配，提升心肺能力。</p></article></div>
+          <div class="col-6 col-lg-3"><article class="course-card"><span class="course-tag">基礎篇 5-6</span><h3>技巧進階期</h3><p>提升步頻、配速與賽前跑程練習。</p></article></div>
+          <div class="col-6 col-lg-3"><article class="course-card"><span class="course-tag">基礎篇 7-8</span><h3>目標衝刺期</h3><p>5K 模擬賽、補給與賽前準備。</p></article></div>
+        </div>
+        <div class="course-links"><a href="#">每週 1 次團體訓練</a><span>＋</span><a href="#">2 次線上自主練跑表</a><span>＋</span><a href="#">專屬教練隨時輔導</a></div>
+      </div>
+    </section>
+
+    <section class="signup-section" id="signup">
+      <div class="container">
+        <div class="section-heading"><h2>預約體驗</h2><p>跑出第一步，免費體驗一堂新手跑班課！</p></div>
+        <form class="signup-form">
+          <div class="mb-3"><label for="name" class="form-label">您的姓名</label><input type="text" class="form-control" id="name" placeholder="請輸入姓名"></div>
+          <div class="mb-3"><label for="phone" class="form-label">聯絡電話</label><input type="tel" class="form-control" id="phone" placeholder="請輸入手機號碼"></div>
+          <div class="mb-3"><label for="email" class="form-label">電子信箱</label><input type="email" class="form-control" id="email" placeholder="請輸入 E-mail"></div>
+          <div class="mb-3"><label for="location" class="form-label">目前跑步地點</label><select class="form-select" id="location"><option selected>請選擇地區</option><option>台北市</option><option>新北市</option><option>桃園市</option></select></div>
+          <div class="mb-3"><label for="experience" class="form-label">跑步經驗與需求</label><select class="form-select" id="experience"><option selected>完全沒有跑步經驗</option><option>曾參加過路跑賽事</option><option>正在為 10K 做準備</option></select></div>
+          <div class="form-check mb-3"><input class="form-check-input" type="checkbox" id="privacy" checked><label class="form-check-label" for="privacy">同意提供聯絡方式以安排體驗課資訊。</label></div>
+          <button type="submit" class="btn signup-submit">立即預約免費體驗課 →</button>
+          <p class="privacy-note">◎ 個資保護聲明　報名資料僅供課程聯繫使用。</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top"><a class="footer-brand" href="#"><span class="brand-mark">✈</span> 全速奔跑｜新手跑班</a><nav><a href="#pain">關於跑班</a><a href="#solution">課程特色</a><a href="#plan">課程內容</a><a href="#signup">常見問題</a></nav></div>
+      <div class="footer-bottom"><p>© 2026 全速奔跑 Running Club. All rights reserved.</p><div class="social-links"><a href="#">f</a><a href="#">t</a><a href="#">◎</a></div></div>
+    </div>
+  </footer>
+
   <script src="js/bootstrap.bundle.min.js"></script>
 </body>
 
